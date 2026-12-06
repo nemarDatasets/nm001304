@@ -1,55 +1,16 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Cross-modal Distractor-Induced Deafness (Distractor-evoked ERPs)",
+  "description": "Raw continuous scalp EEG recordings from 26 participants (21.93 hours total) performing a cross-modal distractor-induced deafness task. A visual cue signaled the onset of an auditory target in concurrent rapid serial visual and auditory presentation streams, while 0 to 6 task-irrelevant auditory distractors were presented at 0 ms or 300 ms SOA. The dataset supports analysis of distractor-evoked ERPs and has been converted to BIDS BrainVision format.",
+  "methods_description": "EEG was recorded with a 40-channel Compumedics Neuroscan NuAmps amplifier at 500 Hz with a 0.1-100 Hz bandpass. The montage had 29 active Ag/AgCl scalp electrodes in 10-20 positions, linked earlobe references, and 4 EOG channels, with ground at FCz. Original Neuroscan .cnt files were calibrated to microvolts and converted to BrainVision format. Hardware triggers were matched to the upstream trial-condition marker files.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Hanke, Sophie": {
       "orcid": "0009-0002-8067-8446"
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.17632/33swrjzp5g.1",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1371/journal.pone.0309425",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001304",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001304",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Cross-modal Distractor-Induced Deafness (Distractor-evoked ERPs)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "5.88 GB (54 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
-  "description": "Raw continuous scalp EEG recordings from 26 participants (21.93 hours total) in a cross-modal distractor-induced deafness study. Participants performed a rapid serial visual/auditory presentation task in which a visual cue signaled an auditory target, while 0 to 6 task-irrelevant distractors were presented at 0 ms or 300 ms SOA. The data were converted to BIDS BrainVision format from the original Mendeley Data deposit. Note: the associated publication (Hanke & Niedeggen, 2024) reports 27 participants in its full sample, whereas the upstream deposit provides raw recordings for 26 participants, all of which are included here. The publication title uses the term 'blindness', while the dataset and deposit use 'deafness'.",
-  "methods_description": "EEG was recorded with a 40-channel Compumedics Neuroscan NuAmps amplifier at 500 Hz, with 29 Ag/AgCl scalp electrodes in 10-20 positions, linked earlobe references, and 4 EOG channels. Original Neuroscan .cnt files were calibrated to microvolts and written to BrainVision format. Hardware triggers were matched to the upstream trial-condition marker files.",
   "keywords": [
     {
       "term": "EEG"
@@ -64,11 +25,51 @@
       "term": "cross-modal attention"
     },
     {
-      "term": "rapid serial presentation"
+      "term": "auditory perception"
     },
     {
-      "term": "auditory perception"
+      "term": "rapid serial presentation"
     }
   ],
-  "source_hash": "23a3d8f6a6ff86760bcf4a3b37c8856b4e32a120fe4ca4134d22add312b8030a"
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/33swrjzp5g.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001304",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001304",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.bandc.2026.106458",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "5.88 GB (54 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "758a96ac62cb6449d6c8101bcf360ff577e768f8e122fff9b10f8c54a68f23da"
 }
