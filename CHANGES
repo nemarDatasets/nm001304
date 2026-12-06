@@ -1,2 +1,6 @@
+1.0.1 2026-12-06
+  - Replaced mislinked 2024 PLOS ONE citation with the exact bidirectional companion article Hanke & Niedeggen (2026), Brain and Cognition (doi:10.1016/j.bandc.2026.106458), whose Data Availability section explicitly cites doi:10.17632/33swrjzp5g.1.
+  - Updated EthicsApprovals and README to the verbatim Freie Universität Berlin (027/2019) approval sentence from Section 2.1 of Hanke & Niedeggen (2026) and reconciled the exact N=26 final sample.
+
 1.0.0 2026-12-06
   - Initial BIDS conversion of all 26 raw Neuroscan NuAmps .cnt recordings from Mendeley Data doi:10.17632/33swrjzp5g.1 (Version 1) into lossless float32 BrainVision format (21.93 hours total, 18719 events).

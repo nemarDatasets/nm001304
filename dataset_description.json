@@ -6,11 +6,11 @@
   "Authors": [
     "Hanke, Sophie"
   ],
-  "Acknowledgements": "Original raw Neuroscan NuAmps EEG recordings deposited by Sophie Hanke on Mendeley Data (doi:10.17632/33swrjzp5g.1, Version 1) supporting Hanke & Niedeggen (2024), PLOS ONE (doi:10.1371/journal.pone.0309425). Converted to BIDS BrainVision format for NEMAR archiving.",
-  "HowToAcknowledge": "Please cite the Mendeley Data deposit (Hanke, Sophie, 2024, Cross-modal Distractor-Induced Deafness (Distractor-evoked ERPs), Mendeley Data, V1, doi:10.17632/33swrjzp5g.1) and the associated publication: Hanke, S., & Niedeggen, M. (2024). Event-related potentials of stimuli inhibition and access in cross-modal distractor-induced deafness. PLOS ONE, 19(10), e0309425. https://doi.org/10.1371/journal.pone.0309425.",
+  "Acknowledgements": "Original raw Neuroscan NuAmps EEG recordings deposited by Sophie Hanke on Mendeley Data (doi:10.17632/33swrjzp5g.1, Version 1) supporting Hanke & Niedeggen (2026), Brain and Cognition (doi:10.1016/j.bandc.2026.106458). Converted to BIDS BrainVision format for NEMAR archiving.",
+  "HowToAcknowledge": "Please cite the Mendeley Data deposit (Hanke, Sophie, Cross-modal Distractor-Induced Deafness (Distractor-evoked ERPs), Mendeley Data, V1, doi:10.17632/33swrjzp5g.1) and the associated publication: Hanke, S., & Niedeggen, M. (2026). Auditory distractor processing under concurrent visual cueing: ERP correlates of cross-modal distractor-induced deafness. Brain and Cognition, 106458. https://doi.org/10.1016/j.bandc.2026.106458.",
   "ReferencesAndLinks": [
     "https://doi.org/10.17632/33swrjzp5g.1",
-    "https://doi.org/10.1371/journal.pone.0309425"
+    "https://doi.org/10.1016/j.bandc.2026.106458"
   ],
   "SourceDatasets": [
     {
@@ -20,7 +20,7 @@
     }
   ],
   "EthicsApprovals": [
-    "The experimental procedure described in the following was approved beforehand by the local ethics committee at Freie Universität Berlin (027/2019)."
+    "The study protocol was approved in advance by the local ethics committee of Freie Universität Berlin (027/2019)."
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }
