@@ -1,0 +1,8 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant identifier"
+  },
+  "source_id": {
+    "Description": "Original numeric participant code from Mendeley Data doi:10.17632/33swrjzp5g.1"
+  }
+}

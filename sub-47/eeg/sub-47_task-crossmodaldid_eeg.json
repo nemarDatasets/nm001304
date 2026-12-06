@@ -1,0 +1,20 @@
+{
+  "TaskName": "crossmodaldid",
+  "TaskDescription": "Cross-modal distractor-induced deafness (DID) rapid serial visual/auditory presentation (RSVP/RSAP) task with visual cue and auditory target detection (Hanke & Niedeggen, 2024, PLOS ONE).",
+  "Manufacturer": "Compumedics Neuroscan",
+  "ManufacturersModelName": "NuAmps 40-channel",
+  "SamplingFrequency": 500.0,
+  "PowerLineFrequency": 50,
+  "EEGReference": "linked earlobes (A1, A2)",
+  "EEGGround": "FCz",
+  "EEGChannelCount": 31,
+  "EOGChannelCount": 4,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 5,
+  "TriggerChannelCount": 0,
+  "RecordingDuration": 2794.6,
+  "RecordingType": "continuous",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a"
+}

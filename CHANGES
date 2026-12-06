@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS conversion of all 26 raw Neuroscan NuAmps .cnt recordings from Mendeley Data doi:10.17632/33swrjzp5g.1 (Version 1) into lossless float32 BrainVision format (21.93 hours total, 18719 events).
