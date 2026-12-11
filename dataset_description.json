@@ -22,5 +22,6 @@
   "EthicsApprovals": [
     "The study protocol was approved in advance by the local ethics committee of Freie Universität Berlin (027/2019)."
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.2",
+  "DatasetDOI": "10.82901/nemar.nm001304"
 }
