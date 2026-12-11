@@ -4,10 +4,10 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Hanke, Sophie"
+    "Sophie Hanke"
   ],
-  "Acknowledgements": "Original raw Neuroscan NuAmps EEG recordings deposited by Sophie Hanke on Mendeley Data (doi:10.17632/33swrjzp5g.1, Version 1) supporting Hanke & Niedeggen (2026), Brain and Cognition (doi:10.1016/j.bandc.2026.106458). Converted to BIDS BrainVision format for NEMAR archiving.",
-  "HowToAcknowledge": "Please cite the Mendeley Data deposit (Hanke, Sophie, Cross-modal Distractor-Induced Deafness (Distractor-evoked ERPs), Mendeley Data, V1, doi:10.17632/33swrjzp5g.1) and the associated publication: Hanke, S., & Niedeggen, M. (2026). Auditory distractor processing under concurrent visual cueing: ERP correlates of cross-modal distractor-induced deafness. Brain and Cognition, 106458. https://doi.org/10.1016/j.bandc.2026.106458.",
+  "Acknowledgements": "Original raw Compumedics Neuroscan NuAmps EEG recordings deposited by Sophie Hanke on Mendeley Data (doi:10.17632/33swrjzp5g.1, Version 1, 2026, CC-BY-4.0) accompanying Hanke & Niedeggen (2026), Brain and Cognition, 197, 106458 (doi:10.1016/j.bandc.2026.106458).",
+  "HowToAcknowledge": "Please cite the Mendeley Data release (Hanke, S., 2026, 'Cross-modal Distractor-Induced Deafness (Distractor-evoked ERPs)', Mendeley Data, Version 1, https://doi.org/10.17632/33swrjzp5g.1) and the companion article: Hanke, S., & Niedeggen, M. (2026). Auditory distractor processing under concurrent visual cueing: ERP correlates of cross-modal distractor-induced deafness. Brain and Cognition, 197, 106458. https://doi.org/10.1016/j.bandc.2026.106458.",
   "ReferencesAndLinks": [
     "https://doi.org/10.17632/33swrjzp5g.1",
     "https://doi.org/10.1016/j.bandc.2026.106458"
@@ -22,5 +22,5 @@
   "EthicsApprovals": [
     "The study protocol was approved in advance by the local ethics committee of Freie Universität Berlin (027/2019)."
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }
