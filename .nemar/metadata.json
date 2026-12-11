@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cross-modal Distractor-Induced Deafness (Distractor-evoked ERPs)",
-  "description": "Raw continuous scalp EEG recordings from 26 participants (21.9 hours total, 500 Hz) in a cross-modal distractor-induced deafness study. Participants performed a rapid serial auditory/visual presentation task in which a visual cue signaled the onset of an auditory target embedded in a stream of 0 to 6 preceding auditory distractors, at cue-target SOAs of 0 or 300 ms. The dataset supports analysis of distractor-evoked ERPs under concurrent visual cueing.",
-  "methods_description": "EEG was recorded with a 40-channel Compumedics Neuroscan NuAmps amplifier at 500 Hz (0.1-100 Hz bandpass). It used 29 active Ag/AgCl scalp electrodes in an equidistant 10-20 EASYCAP, linked earlobe references, and 4 bipolar EOG channels, with ground at FCz. Original 16-bit .cnt files were calibrated to microvolts and converted to BIDS BrainVision format. Hardware triggers were matched to condition marker files from the original release.",
+  "description": "Raw continuous scalp EEG recordings from 26 participants (about 21.9 hours at 500 Hz) in a cross-modal distractor-induced deafness (DID) study. Participants performed a rapid serial auditory/visual presentation task in which a visual cue signaled the onset of an auditory target. The target was preceded by 0 to 6 auditory distractors, at cue-target SOAs of 0 or 300 ms. The dataset supports analysis of distractor-evoked ERPs under concurrent visual cueing.",
+  "methods_description": "Data were recorded with a 40-channel Compumedics Neuroscan NuAmps amplifier at 500 Hz (0.1-100 Hz bandpass). The montage had 29 Ag/AgCl scalp electrodes in an equidistant 10-20 cap, linked earlobe references, and 4 bipolar EOG channels. Original Neuroscan .cnt files were calibrated to microvolts and converted to BIDS BrainVision format. Hardware triggers were matched to the upstream trial-condition marker files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,7 +28,7 @@
       "term": "auditory perception"
     },
     {
-      "term": "attentional blink"
+      "term": "visual cueing"
     }
   ],
   "related_identifiers": [
@@ -71,5 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "82963c3350995c2c821673b0b34d120d06194bbc4bc95487f22d7013c36e6159"
+  "source_hash": "1747f8a552b64f1945946fb3a100e5194cc07cad0b94e49ae9ce4eba0b867147"
 }
